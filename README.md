@@ -1,26 +1,30 @@
-# 👋 Hi, I’m Aaron Mendez
+# 👋 Hi, I’m Aarón Méndez
 
-**Computer Engineering Student @UDC** | Software Development & Systems Architecture
+**Computer Engineer & Web Developer** | Systems Architecture & Software Development
 
-I balance professional Web Development with my Computer Engineering degree at UDC. Focused on understanding software under the hood and building robust, clean, and scalable web solutions using **JavaScript**, **PHP**, and modern frameworks like **React**.
+I bridge academic rigor in **Computer Engineering (UDC)** with hands-on software development. Focused on building robust, scalable web applications and backend systems, while deepening my knowledge in software architecture and algorithms.
 
-## 💻 Technologies
+---
+
+## 💻 Technologies & Stack
 
 | Category | Technologies |
 | :--- | :--- |
-| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-ffffff?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8) ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white) |
-| **Backend** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) |
-| **CMS** | ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) |
+| **Languages & Core** | ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) |
+| **Web Development** | ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) |
+| **Infrastructure & DBs** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
 
-## 📚 Learning
+---
+
+## 📚 Currently Learning & Focus
+
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-298D46?style=for-the-badge)
+![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-298D46?style=for-the-badge&logo=codefactor&logoColor=white)
 
-## 🌍 Let's Connect!
-<a href="https://www.linkedin.com/in/aaronmendezz/">
-     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-<a href="mailto:info@aaronmendez.es">
-     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
+---
+
+## 🌐 Connect With Me
+
+[![Portfolio](https://img.shields.io/badge/Website-aaronmendez.es-111111?style=for-the-badge&logo=astro&logoColor=white)](https://aaronmendez.es)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Faaronmendezz-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555)](https://www.linkedin.com/in/aaronmendezz/)
+[![Email](https://img.shields.io/badge/Email-info%40aaronmendez.es-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@aaronmendez.es)
