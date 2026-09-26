@@ -6,6 +6,13 @@ I bridge academic rigor in **Computer Engineering (UDC)** with hands-on software
 
 ---
 
+## 🚀 Featured Projects
+
+* **[Ecocompañeiros](https://www.ecocompaneiros.gal/)**: Environmental gamification web platform promoted by the Xunta de Galicia. It encourages recycling among 1,000 university students across 250 shared flats in Santiago through interactive challenges over 9 months.
+* **[DSAVision](https://www.dsavision.dev/)**: Interactive web tool built to visualize data structures and algorithms in real time. Focused on performance, smooth animations, and automated deployment pipelines.
+
+---
+
 ## 💻 Technologies & Stack
 
 | Category | Technologies |
@@ -25,6 +32,6 @@ I bridge academic rigor in **Computer Engineering (UDC)** with hands-on software
 
 ## 🌐 Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Website-aaronmendez.es-111111?style=for-the-badge&logo=astro&logoColor=white)](https://aaronmendez.es)
+[![Portfolio](https://img.shields.io/badge/Website-aaronmendez.es-111111?style=for-the-badge&logo=firefox&logoColor=white)](https://aaronmendez.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Faaronmendezz-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555)](https://www.linkedin.com/in/aaronmendezz/)
 [![Email](https://img.shields.io/badge/Email-info%40aaronmendez.es-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@aaronmendez.es)
