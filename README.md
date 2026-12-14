@@ -2,7 +2,7 @@
 
 **Computer Engineering Student & Web Developer** | Systems Architecture & Software Development
 
-I bridge academic rigor in **Computer Engineering (UDC)** with hands-on software development. Focused on building robust, scalable web applications and backend systems, while deepening my knowledge in software architecture and algorithms.
+I bridge academic rigor in **Computer Engineering (UDC)** with hands-on software development. Currently working as a web developer at **Clink Web Value**, while building robust, scalable web applications and backend systems and deepening my knowledge in software architecture and algorithms.
 
 ---
 
