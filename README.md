@@ -8,7 +8,7 @@ I bridge academic rigor in **Computer Engineering (UDC)** with hands-on software
 
 ## 🚀 Featured Projects
 
-* **[Ecocompañeiros](https://www.ecocompaneiros.gal/)**: Environmental gamification web platform promoted by the Xunta de Galicia. It encourages recycling among 1,000 university students across 250 shared flats in Santiago through interactive challenges over 9 months.
+* **[EcoCompañeiros](https://www.ecocompaneiros.gal/)**: Environmental gamification web platform promoted by the Xunta de Galicia. It encourages recycling among 1,000 university students across 250 shared flats in Santiago through interactive challenges over 9 months.
 * **[DSAVision](https://www.dsavision.dev/)**: Interactive web tool built to visualize data structures and algorithms in real time. Focused on performance, smooth animations, and automated deployment pipelines.
 
 ---
